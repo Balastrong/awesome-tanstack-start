@@ -49,6 +49,7 @@
 
 ## Integrations
 
+- [Mockatoo](https://mockatoo.globalunderdog.com): Free mock OAuth provider for testing sign-in in development, E2E tests and CI, with TanStack Start examples for [Better Auth](https://github.com/mockatoo/examples/tree/main/better-auth-tanstack-start) and [Auth.js](https://github.com/mockatoo/examples/tree/main/authjs-tanstack-start)
 - [better-auth](https://www.better-auth.com/docs/integrations/tanstack): The most comprehensive authentication framework for TypeScript
 - [browser-eco](https://github.com/instructa/browser-echo): Stream browser logs to terminal, zero setup, perfect for Ai Agents
 - [Clerk](https://clerk.com/docs/tanstack-react-start/getting-started/quickstart): The most comprehensive User Management Platform
