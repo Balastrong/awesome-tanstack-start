@@ -60,6 +60,7 @@
 - [OpenReceive](https://openreceive.org/integrations/tanstack-start): Open-source Bitcoin Lightning checkout, paid straight to your own wallet
 - [Reylo](https://github.com/reylosql/reylo): Import .sql files into TypeScript with types inferred from your database, through the Vite plugin
 - [Sentry](https://docs.sentry.io/platforms/javascript/guides/react/features/tanstack-router/): Application monitoring software
+- [shopify-app-tanstack-start](https://github.com/amjadiqbal/shopify-app-tanstack-start): Build embedded Shopify apps on TanStack Start: session tokens and token exchange, webhooks, app proxy and billing (community package).
 - [Strapi](https://strapi.io/integrations/tanstack): Open-source headless CMS
 - [tanstack-fetch](https://mohamadgarmabi.github.io/tanstack-fetch/blog/tanstack-start-router-tanstack-fetch): Typed fetch client for TanStack Query with Start/Router loaders, SSR cookie forwarding and a tRPC link
 - [uploadthing](https://docs.uploadthing.com/getting-started/tanstack-start): File uploads for modern web devs
