@@ -61,6 +61,7 @@
 - [Supastack](https://supastack.dev/?ref=gh_tanstack): SaaS kit with a dual web engine (Next.js 16 + TanStack Start) plus Expo mobile and Tauri desktop apps in one Turborepo — auth, 8+ payment gateways, AI, i18n.
 
 - [SaaScaffold](https://saascaffold.com/): Commercial TypeScript SaaS starter for Cloudflare Workers (TanStack Start + Drizzle D1/PostgreSQL) with 40 coding-agent runbooks, multi-provider payments, credit ledger, AI jobs, and an admin center.
+- ![Start Version](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/A7s-AI/a7s-builder/refs/heads/main/template/package.json&query=%24.dependencies.%40tanstack%2Freact-start&label=start) [a7S Builder](https://github.com/A7s-AI/a7s-builder): MIT-licensed, Cloudflare-native (Workers, D1, R2, Containers) SaaS and AI product starter with TanStack Start, official `cf` CLI, multi-gateway payments (Stripe, Dodo Payments, Waffo), atomic credit ledger, 8-language i18n, and wish-driven agent scaffolding.
 
 ## Integrations
 
