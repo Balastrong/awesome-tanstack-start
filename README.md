@@ -58,6 +58,8 @@
 - ![Start Version](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/vibe-with-me/withme-starter/refs/heads/main/apps/web/package.json&query=%24.dependencies.%40tanstack%2Freact-start&label=start) [withme-starter](https://github.com/vibe-with-me/withme-starter): Full-stack starter for apps where people meet in person: TanStack Start on Cloudflare Workers, an Expo app, and Supabase with row-level security, plus NFC/QR tags, connections, gatherings and push notifications.
 - ![Start Version](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/rice408s/tanstack-start-cloudflare-starter/refs/heads/main/package.json&query=%24.dependencies.%40tanstack%2Freact-start&label=start) [tanstack-start-cloudflare-starter](https://github.com/rice408s/tanstack-start-cloudflare-starter): TanStack Start on Cloudflare Workers with D1, R2, passwordless Better Auth, Drizzle ORM, Paraglide i18n and an MDX blog/docs, plus rules for AI coding agents.
 - ![Start Version](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/agusmdev/fullstack-ai-template/refs/heads/main/frontend/package.json&query=%24.devDependencies.%40tanstack%2Freact-start&label=start) [burntop](https://github.com/agusmdev/fullstack-ai-template): Full-stack template with TanStack Start, FastAPI and Postgres for AI coding agents. Auth, CRUD and end-to-end tests included; mocks and untested routes fail the build.
+- [Supastack](https://supastack.dev/?ref=gh_tanstack): SaaS kit with a dual web engine (Next.js 16 + TanStack Start) plus Expo mobile and Tauri desktop apps in one Turborepo — auth, 8+ payment gateways, AI, i18n.
+
 
 ## Integrations
 
