@@ -71,6 +71,7 @@
 - [Mockatoo](https://mockatoo.globalunderdog.com): Mock OAuth provider for development and sign-in tests, with TanStack Start examples for [Better Auth](https://github.com/mockatoo/examples/tree/main/better-auth-tanstack-start) and [Auth.js](https://github.com/mockatoo/examples/tree/main/authjs-tanstack-start).
 - [Netlify](https://docs.netlify.com/build/frameworks/framework-setup-guides/tanstack-start/): Hosting platform with TanStack Start deployment support.
 - [OpenReceive](https://openreceive.org/integrations/tanstack-start): Open-source Bitcoin Lightning checkout, paid straight to your own wallet.
+- [Plandalf](https://plandalf.com/docs/frameworks/tanstack-start): React components that add Plandalf checkouts and deadline timers to TanStack Start routes (paid service, free for your first $2k in sales).
 - [Reylo](https://github.com/reylosql/reylo): Import .sql files into TypeScript with types inferred from your database, through the Vite plugin.
 - [Sentry](https://docs.sentry.io/platforms/javascript/guides/react/features/tanstack-router/): Application monitoring software.
 - [shopify-app-tanstack-start](https://github.com/amjadiqbal/shopify-app-tanstack-start): Build embedded Shopify apps on TanStack Start: session tokens and token exchange, webhooks, app proxy and billing (community package).
