@@ -68,6 +68,7 @@
 - [browser-echo](https://github.com/instructa/browser-echo): Streams browser logs to the terminal for development and AI coding agents.
 - [Clerk](https://clerk.com/docs/tanstack-react-start/getting-started/quickstart): Authentication and user management with a TanStack Start integration.
 - [Convex](https://docs.convex.dev/client/react/tanstack-start/): Reactive database with a TanStack Start integration.
+- [First Worker](https://github.com/primitivesystemsdev/examples/tree/main/examples/tanstack-postgres): A TanStack Start route queues reports in PostgreSQL for a separate Node.js worker.
 - [Mockatoo](https://mockatoo.globalunderdog.com): Mock OAuth provider for development and sign-in tests, with TanStack Start examples for [Better Auth](https://github.com/mockatoo/examples/tree/main/better-auth-tanstack-start) and [Auth.js](https://github.com/mockatoo/examples/tree/main/authjs-tanstack-start).
 - [Netlify](https://docs.netlify.com/build/frameworks/framework-setup-guides/tanstack-start/): Hosting platform with TanStack Start deployment support.
 - [OpenReceive](https://openreceive.org/integrations/tanstack-start): Open-source Bitcoin Lightning checkout, paid straight to your own wallet.
