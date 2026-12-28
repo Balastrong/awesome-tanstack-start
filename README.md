@@ -24,6 +24,7 @@
 
 ## Apps
 
+- ![Start Version](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/anxkhn/burnermail/refs/heads/main/package.json&query=%24.dependencies.%40tanstack%2Freact-start&label=start) [BurnerMail](https://github.com/anxkhn/burnermail): Disposable email addresses for your Cloudflare domains with live OTP capture, R2 attachments, and optional Gmail forwarding. [Live app](https://labs.anaskhan.me/burnermail/).
 - ![Start Version](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/Balastrong/confhub/refs/heads/main/package.json&query=%24.dependencies.%40tanstack%2Freact-start&label=start) [ConfHub](https://github.com/Balastrong/confhub): Discover tech conferences, meetups, and workshops around the world.
 - ![Start Version](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/specfy/getstack/refs/heads/main/apps/frontend/package.json&query=%24.dependencies.%40tanstack%2Freact-start&label=start) [GetStack](https://github.com/specfy/getstack): Explore the most popular technologies and repositories, refreshed every week.
 - ![Start Version](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/wherexml/image-aspect-ratio/refs/heads/main/package.json&query=%24.dependencies.%40tanstack%2Freact-start&label=start) [Image Aspect Ratio](https://github.com/wherexml/image-aspect-ratio): Browser tool for calculating image aspect ratios, matching dimensions, and previewing framing.
@@ -36,6 +37,7 @@
 - ![Start Version](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/saasyland/saasyland.com/refs/heads/main/package.json&query=%24.dependencies.%40tanstack%2Freact-start&label=start) [SaaSy Land](https://github.com/saasyland/saasyland.com): MIT-licensed source of a SaaS website with authentication, payments, an admin dashboard, and multilingual docs on Cloudflare Workers.
 - ![Start Version](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/TanStack/tanstack.com/refs/heads/main/package.json&query=%24.dependencies.%40tanstack%2Freact-start&label=start) [Tanstack.com](https://github.com/TanStack/tanstack.com): The official website for TanStack libraries.
 - ![Start Version](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/nikolovlazar/trivius/refs/heads/main/package.json&query=%24.dependencies.%40tanstack%2Fstart&label=start) [Trivius](https://github.com/nikolovlazar/trivius): A trivia app for in-person meetups.
+- ![Start Version](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/anxkhn/polity/refs/heads/main/package.json&query=%24.dependencies.%40tanstack%2Freact-start&label=start) [Polity](https://github.com/anxkhn/polity): Interactive world atlas of two-way diplomatic state recognition across 205 polities and 15 disputed border zones. [Live app](https://labs.anaskhan.me/polity).
 
 ## Articles
 
