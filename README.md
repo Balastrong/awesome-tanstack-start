@@ -24,6 +24,7 @@
 
 ## Apps
 
+- ![Start Version](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/betterrewards/betterrewards/refs/heads/main/apps/app/package.json&query=%24.dependencies.%40tanstack%2Freact-start&label=start) [BetterRewards](https://github.com/betterrewards/betterrewards): MIT-licensed self-hosted affiliate software for SaaS and mobile apps with verified billing webhooks, an append-only Postgres ledger, and direct payouts, running on Docker, Vercel, or Cloudflare Workers.
 - ![Start Version](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/Balastrong/confhub/refs/heads/main/package.json&query=%24.dependencies.%40tanstack%2Freact-start&label=start) [ConfHub](https://github.com/Balastrong/confhub): Discover tech conferences, meetups, and workshops around the world.
 - ![Start Version](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/specfy/getstack/refs/heads/main/apps/frontend/package.json&query=%24.dependencies.%40tanstack%2Freact-start&label=start) [GetStack](https://github.com/specfy/getstack): Explore the most popular technologies and repositories, refreshed every week.
 - ![Start Version](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/wherexml/image-aspect-ratio/refs/heads/main/package.json&query=%24.dependencies.%40tanstack%2Freact-start&label=start) [Image Aspect Ratio](https://github.com/wherexml/image-aspect-ratio): Browser tool for calculating image aspect ratios, matching dimensions, and previewing framing.
